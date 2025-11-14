@@ -70,7 +70,7 @@ class NetworkTopo(Topo):
                      params2={'ip': '10.0.2.1/24'})
     
 def run():
-    "Test linux router"
+    "Test Network Topology"
     topo = NetworkTopo()
     net = Mininet(topo=topo, waitConnected=True)
     net.start()
@@ -93,4 +93,5 @@ def run():
 
 if __name__ == '__main__':
     setLogLevel('info')
+
     run()
